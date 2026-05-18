@@ -7,8 +7,8 @@ authors:
     given-names: "Armin"
     email: "a.bayati.brain@gmail.com"
     orcid: "https://orcid.org/0000-0000-0000-0000"
-repository-code: "https://github.com/arminbayati/morph2expr"
-url: "https://arminbayati.github.io/morph2expr/"
+repository-code: "https://github.com/abayatibrain/morph2expr"
+url: "https://abayatibrain.github.io/morph2expr/"
 license: MIT
 version: "0.1.0"
 date-released: "2026-05-18"

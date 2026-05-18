@@ -2,7 +2,7 @@
 
 *A CLIP-style contrastive model aligning Cell Painting morphology with L1000 transcriptomic signatures — a methods demonstration on public paired data, with honest evaluation under the hardest defensible split.*
 
-[![CI](https://github.com/arminbayati/morph2expr/actions/workflows/ci.yml/badge.svg)](https://github.com/arminbayati/morph2expr/actions/workflows/ci.yml) ![License](https://img.shields.io/badge/License-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
+[![CI](https://github.com/abayatibrain/morph2expr/actions/workflows/ci.yml/badge.svg)](https://github.com/abayatibrain/morph2expr/actions/workflows/ci.yml) ![License](https://img.shields.io/badge/License-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 
 ## What biological question this answers
 
@@ -46,7 +46,7 @@ flowchart TB
 ## Quickstart
 
 ```bash
-git clone https://github.com/arminbayati/morph2expr
+git clone https://github.com/abayatibrain/morph2expr
 cd morph2expr
 uv sync
 ./scripts/download_data.sh

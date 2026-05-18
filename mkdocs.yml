@@ -1,8 +1,8 @@
 site_name: morph2expr
 site_description: CLIP-style contrastive alignment of Cell Painting morphology with L1000 transcriptomic signatures.
-site_url: https://arminbayati.github.io/morph2expr/
-repo_url: https://github.com/arminbayati/morph2expr
-repo_name: arminbayati/morph2expr
+site_url: https://abayatibrain.github.io/morph2expr/
+repo_url: https://github.com/abayatibrain/morph2expr
+repo_name: abayatibrain/morph2expr
 edit_uri: edit/main/docs/
 
 theme:
