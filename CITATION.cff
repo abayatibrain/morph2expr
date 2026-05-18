@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "morph2expr"
+abstract: "CLIP-style contrastive alignment of Cell Painting morphology with L1000 transcriptomic signatures."
+authors:
+  - family-names: "Bayati"
+    given-names: "Armin"
+    email: "a.bayati.brain@gmail.com"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/arminbayati/morph2expr"
+url: "https://arminbayati.github.io/morph2expr/"
+license: MIT
+version: "0.1.0"
+date-released: "2026-05-18"
+keywords:
+  - bioinformatics
+  - computational-biology
+  - neurodegeneration
