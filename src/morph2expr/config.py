@@ -7,6 +7,7 @@ explaining *why* this value, not just what.
 The defaults reflect the values committed to in ADR-0001 and subsequent ADRs.
 If you want to change a default, write a superseding ADR first.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -17,9 +18,7 @@ from pathlib import Path
 class PathsConfig:
     """Filesystem layout. Override via env or CLI flags."""
 
-    cache_dir: Path = field(
-        default_factory=lambda: Path.home() / ".cache" / "morph2expr"
-    )
+    cache_dir: Path = field(default_factory=lambda: Path.home() / ".cache" / "morph2expr")
     """Where downloaded raw data lives. Configurable so shared-filesystem
     users can override (§2.6)."""
 
