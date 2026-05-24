@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added — first implementation slice (2026-05-23)
+- **`models/encoders.py`** — `MorphologyEncoder` and `ExpressionEncoder`
+  medium-MLP encoders per ADR-0002 (3 Linear, hidden 512, projection
+  256, LayerNorm + GELU + Dropout 0.2). L2-normalised outputs.
+- **`models/contrastive.py`** — `LearnableTemperature` (init log(1/0.07),
+  clamped) + `symmetric_infonce(z_a, z_b, temperature)` per ADR-0003.
+- **`data/pairing.py`** — `PairedDataset` + `make_synthetic_paired()`
+  shared-latent generator + `split_train_eval()` perturbation-disjoint
+  splitter.
+- **`eval/retrieval.py`** — top-K + mAP with bootstrap 95% CIs both
+  directions (`evaluate_direction`, `evaluate_both`) per ADR-0004 +
+  `raw_morphology_baseline()` for ADR-0006's mandatory dumb baseline.
+- **23 unit tests** across `test_encoders`, `test_pairing_and_retrieval`.
+  All passing; ruff check clean.
+
 ### Added — ADR sprint (2026-05-19)
 - **ADR-0002** — Encoder size and architecture (proposed medium MLPs,
   3 layers / hidden 512 / projection 256, ~1.5M params per encoder).
